@@ -47,8 +47,3 @@ A time-tracking tool is only as good as its accuracy. Testing gives confidence t
 - data is preserved across interruptions,
 - and extension health remains observable.
 
-## Related pages
-
-- [Reliability and Recovery](Reliability-and-Recovery)
-- [Project Evolution and Roadmap](Project-Evolution-and-Roadmap)
-- [Architecture Overview](Architecture-Overview)
