@@ -78,7 +78,7 @@ It is designed to help users answer questions like:
 - [Architecture Overview](Architecture‐Overview)
 - [Website Classification](Website-Classification)
 - [Privacy and Permissions](Privacy-and-Permissions)
-- [Dashboard and Insights](Dashboard-and-Insights)
+- [Dashboard and Insights](Dashboard‐and‐Insights)
 - [Tab Cleanup and Suggestions](Tab-Cleanup-and-Suggestions) 
 - [Reliability and Recovery](Reliability-and-Recovery)
 - [Testing and Benchmarks](Testing-and-Benchmarks)
