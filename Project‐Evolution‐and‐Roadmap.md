@@ -123,10 +123,3 @@ to
 - doing so reliably and privately.
 
 That story is central to the project’s identity.
-
-## Related pages
-
-- [Home](Home)
-- [How Tracking Works](How-Tracking-Works)
-- [Architecture Overview](Architecture-Overview)
-- [Testing and Benchmarks](Testing-and-Benchmarks)
