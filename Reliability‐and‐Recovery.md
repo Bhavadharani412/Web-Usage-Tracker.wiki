@@ -43,9 +43,3 @@ This improves maintainability and helps validate extension reliability under str
 ## Why reliability matters
 
 For an extension like this, correctness is more important than raw feature count. If timing data is wrong, the tool becomes untrustworthy. WebTrack’s reliability features help ensure that time tracking remains accurate even under system churn.
-
-## Related pages
-
-- [How Tracking Works](How-Tracking-Works)
-- [Architecture Overview](Architecture-Overview)
-- [Testing and Benchmarks](Testing-and-Benchmarks)
