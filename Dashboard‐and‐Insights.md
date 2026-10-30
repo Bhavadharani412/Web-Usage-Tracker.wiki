@@ -47,9 +47,3 @@ The dashboard also includes metrics related to tab quality and maintenance, such
 ## Why it matters
 
 The dashboard transforms collected data into decision-support rather than endless raw numbers. This is one of the project’s most valuable differentiators.
-
-## Related pages
-
-- [How Tracking Works](How-Tracking-Works)
-- [Website Classification](Website-Classification)
-- [Tab Cleanup and Suggestions](Tab-Cleanup-and-Suggestions)
