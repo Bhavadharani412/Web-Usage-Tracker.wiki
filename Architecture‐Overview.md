@@ -104,10 +104,3 @@ The design keeps responsibilities separated:
 - and UI layers read the results for user review.
 
 This keeps the extension maintainable while supporting reliability features such as session recovery and local diagnostics.
-
-## Related pages
-
-- [How Tracking Works](How-Tracking-Works)
-- [Website Classification](Website-Classification)
-- [Reliability and Recovery](Reliability-and-Recovery)
-- [Testing and Benchmarks](Testing-and-Benchmarks)
