@@ -43,9 +43,3 @@ The project is built as a Manifest V3 Chrome extension and includes:
 - UI panes for popup and dashboard,
 - and test tooling for validation.
 
-## Related pages
-
-- [How Tracking Works](How-Tracking-Works)
-- [Architecture Overview](Architecture-Overview)
-- [Dashboard and Insights](Dashboard-and-Insights)
-- [Tab Cleanup and Suggestions](Tab-Cleanup-and-Suggestions)
