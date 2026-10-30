@@ -61,9 +61,3 @@ This ensures the project remains privacy-conscious even while providing robustne
 ## Why this matters
 
 Many browser tools trade user trust for convenience. WebTrack’s approach is different: the extension is built to help the user understand their behavior without turning the browser into a surveillance platform.
-
-## Related pages
-
-- [Getting Started](Getting-Started)
-- [How Tracking Works](How-Tracking-Works)
-- [Testing and Benchmarks](Testing-and-Benchmarks)
