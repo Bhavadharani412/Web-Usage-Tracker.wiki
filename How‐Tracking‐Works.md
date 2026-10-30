@@ -68,9 +68,3 @@ WebTrack does not attempt to measure “everything that happened online.” It f
 - what active tab they were using,
 - how long they spent on it,
 - and how that activity aggregates into daily and weekly patterns.
-
-## Related pages
-
-- [Architecture Overview](Architecture-Overview)
-- [Reliability and Recovery](Reliability-and-Recovery)
-- [Dashboard and Insights](Dashboard-and-Insights)
