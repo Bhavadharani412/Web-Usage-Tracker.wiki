@@ -57,9 +57,3 @@ Classification transforms raw browser history into insightful behavior patterns:
 - “I watch a lot of YouTube”
 - “I am using Google Docs heavily this week”
 - “My browsing is heavily clustered around a few productive websites”
-
-## Related pages
-
-- [Privacy and Permissions](Privacy-and-Permissions)
-- [Dashboard and Insights](Dashboard-and-Insights)
-- [Architecture Overview](Architecture-Overview)
