@@ -75,11 +75,11 @@ It is designed to help users answer questions like:
 
 - [Getting Started](Getting-Started)
 - [How Tracking Works](How-Tracking-Works)
-- [Architecture Overview](Architecture-Overview)
+- [Architecture Overview](Architecture‐Overview)
 - [Website Classification](Website-Classification)
 - [Privacy and Permissions](Privacy-and-Permissions)
 - [Dashboard and Insights](Dashboard-and-Insights)
-- [Tab Cleanup and Suggestions](Tab-Cleanup-and-Suggestions)
+- [Tab Cleanup and Suggestions](Tab-Cleanup-and-Suggestions) 
 - [Reliability and Recovery](Reliability-and-Recovery)
 - [Testing and Benchmarks](Testing-and-Benchmarks)
 - [Project Evolution and Roadmap](Project-Evolution-and-Roadmap)
