@@ -43,9 +43,3 @@ The project is designed to learn from user decisions over time. This helps reduc
 ## Why it matters
 
 This feature bridges the gap between analytics and action. The tool does not just describe attention patterns — it helps users act on them.
-
-## Related pages
-
-- [Dashboard and Insights](Dashboard-and-Insights)
-- [How Tracking Works](How-Tracking-Works)
-- [Architecture Overview](Architecture-Overview)
